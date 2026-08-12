@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ciudadano del Mundo · Restaurante en Majadahonda | Carta y reservas</title>
+<meta name="description" content="Ciudadano del Mundo, cocina de mercado española, italiana y magrebí en Majadahonda (Madrid). Pasta fresca, tajín, cuscús y platos de temporada en un ambiente cercano y sin pretensiones. 4,5★ en Google con más de 161 reseñas. Reservas por teléfono.">
+<meta name="theme-color" content="#1c1712">
+
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Ciudadano del Mundo · Restaurante en Majadahonda">
+<meta property="og:description" content="Cocina de mercado española, italiana y magrebí. 4,5★ en Google con más de 161 reseñas.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta property="og:locale" content="es_ES">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.jpg">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23c9793f'/><text x='50' y='68' font-size='50' font-family='serif' font-weight='bold' fill='%232a2018' text-anchor='middle'>C</text></svg>">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Ciudadano del Mundo",
+  "servesCuisine": ["Española", "Italiana", "Magrebí"],
+  "telephone": "+34910939786",
+  "priceRange": "€€",
+  "image": "assets/hero.jpg",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "161"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "C. Vaguada del Arcipreste, 2",
+    "postalCode": "28220",
+    "addressLocality": "Majadahonda",
+    "addressRegion": "Madrid",
+    "addressCountry": "ES"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:30", "closes": "01:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "08:30", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "08:30", "closes": "00:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "08:30", "closes": "00:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "08:30", "closes": "00:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:30", "closes": "00:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "01:00" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <a href="#inicio" class="brand">
+    <span class="brand__mark">C</span>
+    <span class="brand__name">Ciudadano<span class="brand__sub">Del Mundo</span></span>
+  </a>
+
+  <nav class="nav__links" id="navLinks">
+    <a href="#carta">Carta</a>
+    <a href="#destacados">Destacados</a>
+    <a href="#local">El local</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <div class="nav__side">
+    <a href="tel:+34910939786" class="btn btn--sm btn--primary nav__tel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+      <span>910 93 97 86</span>
+    </a>
+    <button class="nav__burger" id="navBurger" aria-label="Menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
+  <img class="hero__img" src="assets/hero.jpg" alt="Mesa puesta con velas y copas de vino en Ciudadano del Mundo" width="1920" height="1280" fetchpriority="high" decoding="async">
+  <div class="hero__veil" aria-hidden="true"></div>
+
+  <div class="hero__inner">
+    <div class="rating">
+      <span class="rating__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M8.21 13.89 7 23l5-3 5 3-1.21-9.12"/><circle cx="12" cy="8" r="7"/></svg>
+      </span>
+      <strong>4,5</strong>
+      <span class="rating__n">161 reseñas en Google</span>
+    </div>
+
+    <h1>
+      <span>Cocina que viaja,</span>
+      <span class="script">mesa que reúne</span>
+      <span>en el corazón de Majadahonda</span>
+    </h1>
+
+    <p class="hero__text">España, Italia y el Magreb en la misma carta: pasta fresca, tajines especiados y producto de mercado, cocinados con el mismo cariño con el que se cocina en casa.</p>
+
+    <div class="hero__cta">
+      <a href="#carta" class="btn btn--primary btn--lg">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+        Ver la carta
+      </a>
+      <a href="tel:+34910939786" class="btn btn--ghost btn--lg">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        Reservar mesa
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BARRA DE INFO ================= -->
+<div class="infobar">
+  <a class="infobar__item" href="https://www.google.com/maps/search/?api=1&query=Ciudadano+del+Mundo+C.+Vaguada+del+Arcipreste+2+Majadahonda" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+    C. Vaguada del Arcipreste, 2 · Majadahonda
+  </a>
+  <a class="infobar__item" href="tel:+34910939786">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+    910 93 97 86
+  </a>
+  <div class="infobar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+    Comer allí
+  </div>
+  <div class="infobar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+    Para llevar
+  </div>
+  <div class="infobar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+    Se recomienda reservar
+  </div>
+</div>
+
+<!-- ================= DESTACADOS ================= -->
+<section class="feat" id="destacados">
+  <div class="wrap">
+    <header class="shead">
+      <span class="eyebrow">De la casa</span>
+      <h2>Nuestros platos más pedidos</h2>
+    </header>
+
+    <div class="feat__grid">
+      <article class="fcard">
+        <div class="fcard__img">
+          <img src="assets/tajin.jpg" alt="Tajín de cordero con especias y cuscús" width="1200" height="950" loading="lazy" decoding="async">
+          <span class="fcard__tag">Especialidad</span>
+        </div>
+        <div class="fcard__body">
+          <h3>Tajín de cordero</h3>
+          <p>Cordero cocinado a fuego lento con especias magrebíes, ciruelas y almendra tostada, acompañado de cuscús.</p>
+          <span class="price">16,50 €</span>
+        </div>
+      </article>
+
+      <article class="fcard">
+        <div class="fcard__img">
+          <img src="assets/pasta.jpg" alt="Pasta fresca casera con tomate y albahaca" width="1200" height="748" loading="lazy" decoding="async">
+        </div>
+        <div class="fcard__body">
+          <h3>Pasta fresca del día</h3>
+          <p>Elaborada a diario en cocina, con salsa de tomate de temporada, albahaca y un golpe de parmesano.</p>
+          <span class="price">12,90 €</span>
+        </div>
+      </article>
+
+      <article class="fcard">
+        <div class="fcard__img">
+          <img src="assets/burrata.jpg" alt="Burrata con tomate, albahaca y pan tostado" width="1200" height="1800" loading="lazy" decoding="async">
+        </div>
+        <div class="fcard__body">
+          <h3>Burrata con tomate de temporada</h3>
+          <p>Burrata cremosa, tomate maduro, albahaca fresca y aceite de oliva virgen extra.</p>
+          <span class="price">10,50 €</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CARTA ================= -->
+<section class="menu" id="carta">
+  <div class="wrap">
+    <header class="shead">
+      <span class="eyebrow">La carta</span>
+      <h2>Nuestra carta</h2>
+      <p>Un recorrido por tres cocinas que se entienden bien: la despensa española, la tradición italiana y las especias del Magreb.</p>
+    </header>
+
+    <div class="tabs" id="tabs" role="tablist">
+      <button class="tab is-active" data-cat="todo" role="tab" aria-selected="true">Todo</button>
+      <button class="tab" data-cat="cat1" role="tab" aria-selected="false">Para picar</button>
+      <button class="tab" data-cat="cat2" role="tab" aria-selected="false">Pasta e Italia</button>
+      <button class="tab" data-cat="cat3" role="tab" aria-selected="false">Sabores del Magreb</button>
+      <button class="tab" data-cat="cat4" role="tab" aria-selected="false">De la huerta y el mar</button>
+    </div>
+
+    <!-- Precios y platos orientativos — ver aviso de carta de relleno al final de la sección -->
+
+    <div class="menu__cat" data-cat="cat1">
+      <div class="cat-head cat-head--plain">
+        <div>
+          <h3>Para picar</h3>
+          <p>Entrantes para compartir en el centro de la mesa.</p>
+        </div>
+      </div>
+      <ul class="dishes">
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Burrata con tomate de temporada</h4>
+            <p>Burrata cremosa, tomate maduro, albahaca y aceite de oliva virgen extra.</p>
+          </div>
+          <span class="price">10,50 €</span>
+        </li>
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Pastela de pollo</h4>
+            <p>Hojaldre crujiente relleno de pollo especiado, almendra y un toque de canela y azúcar glas.</p>
+          </div>
+          <span class="price">8,90 €</span>
+        </li>
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Croquetas de jamón ibérico</h4>
+            <p>Cremosas, hechas a diario, seis unidades.</p>
+          </div>
+          <span class="price">7,50 €</span>
+        </li>
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Hummus de garbanzo y pimentón</h4>
+            <p>Con pan de pita tostado en casa.</p>
+          </div>
+          <span class="price">6,90 €</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu__cat" data-cat="cat2">
+      <div class="cat-head">
+        <img src="assets/cat-pasta.jpg" alt="" width="800" height="534" loading="lazy" decoding="async" aria-hidden="true">
+        <div>
+          <h3>Pasta e Italia</h3>
+          <p>Pasta fresca elaborada en cocina, al estilo tradicional italiano.</p>
+        </div>
+      </div>
+      <ul class="dishes">
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Pasta fresca del día</h4>
+            <p>Salsa de tomate de temporada, albahaca y parmesano.</p>
+          </div>
+          <span class="price">12,90 €</span>
+        </li>
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Risotto de setas de temporada</h4>
+            <p>Arroz cremoso, setas salteadas y un toque de trufa.</p>
+          </div>
+          <span class="price">14,50 €</span>
+        </li>
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Spaghetti alle vongole</h4>
+            <p>Almejas frescas, ajo, guindilla y vino blanco.</p>
+          </div>
+          <span class="price">15,90 €</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu__cat" data-cat="cat3">
+      <div class="cat-head">
+        <img src="assets/cat-magreb.jpg" alt="" width="800" height="1067" loading="lazy" decoding="async" aria-hidden="true">
+        <div>
+          <h3>Sabores del Magreb</h3>
+          <p>Especias, cocción lenta y recetas de siempre.</p>
+        </div>
+      </div>
+      <ul class="dishes">
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Tajín de cordero <span class="badge">Recomendado</span></h4>
+            <p>Cordero a fuego lento con especias, ciruelas y almendra, con cuscús.</p>
+          </div>
+          <span class="price">16,50 €</span>
+        </li>
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Cuscús real</h4>
+            <p>Cuscús con pollo, cordero, garbanzos y verduras de temporada.</p>
+          </div>
+          <span class="price">15,90 €</span>
+        </li>
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Pollo al limón y aceitunas</h4>
+            <p>Guiso especiado con limón encurtido y aceitunas verdes.</p>
+          </div>
+          <span class="price">13,90 €</span>
+        </li>
+      </ul>
+      <div class="menu__note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
+        <p><strong>Menú del día:</strong> de lunes a viernes, primero, segundo, postre y bebida por 14 €.</p>
+      </div>
+    </div>
+
+    <div class="menu__cat" data-cat="cat4">
+      <div class="cat-head">
+        <img src="assets/cat-entrantes.jpg" alt="" width="800" height="1200" loading="lazy" decoding="async" aria-hidden="true">
+        <div>
+          <h3>De la huerta y el mar</h3>
+          <p>Producto de mercado, cocinado con sencillez.</p>
+        </div>
+      </div>
+      <ul class="dishes">
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Lubina a la plancha</h4>
+            <p>Con verduras de temporada salteadas y aceite de oliva.</p>
+          </div>
+          <span class="price">17,90 €</span>
+        </li>
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Ensalada de temporada</h4>
+            <p>Mezcla de hojas, tomate, queso fresco y frutos secos.</p>
+          </div>
+          <span class="price">9,50 €</span>
+        </li>
+        <li class="dish">
+          <div class="dish__txt">
+            <h4>Solomillo de cerdo al Pedro Ximénez</h4>
+            <p>Con guarnición de patata asada.</p>
+          </div>
+          <span class="price">14,90 €</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Aviso de carta de relleno — dejar SIEMPRE si los platos no son reales -->
+    <div class="menu__note">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <p>
+        <strong>Aviso:</strong> todavía no tenemos la carta real de Ciudadano del Mundo. Los
+        platos y precios de esta página son orientativos, pensados para un restaurante de
+        cocina española, italiana y magrebí como este, y hay que sustituirlos por los
+        definitivos en cuanto los facilite el dueño.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EL LOCAL ================= -->
+<section class="about" id="local">
+  <div class="wrap about__grid">
+    <div class="about__media">
+      <img src="assets/local.jpg" alt="Interior acogedor del comedor de Ciudadano del Mundo" width="1000" height="667" loading="lazy" decoding="async">
+    </div>
+
+    <div class="about__txt">
+      <span class="eyebrow">El local</span>
+      <h2>Tres cocinas, una sola mesa</h2>
+      <p>Ciudadano del Mundo nació de una idea sencilla: juntar en una misma carta la cocina de mercado española, la tradición italiana y las especias del Magreb, sin que ninguna pise a la otra.</p>
+      <p>Un sitio acogedor y sin pretensiones, con terraza, pensado para comer bien y sin prisa, ya sea en el menú del día entre semana o en una cena tranquila el fin de semana.</p>
+
+      <ul class="ticks">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+          Cocina de mercado, italiana y magrebí en la misma carta
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+          Terraza y ambiente tranquilo
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+          Menú del día de lunes a viernes
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+          4,5★ en Google con más de 161 reseñas
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALERIA ================= -->
+<section class="gallery">
+  <div class="wrap">
+    <header class="shead">
+      <span class="eyebrow">Así se ve</span>
+      <h2>De la cocina a la mesa</h2>
+    </header>
+    <div class="gallery__grid">
+      <img src="assets/gal-1.jpg" alt="Mesa servida con plato de pescado y copas de vino" width="900" height="600" loading="lazy" decoding="async">
+      <img src="assets/gal-2.jpg" alt="Bowl de verduras frescas de temporada" width="900" height="600" loading="lazy" decoding="async">
+      <img src="assets/gal-3.jpg" alt="Panes artesanos recién horneados" width="900" height="599" loading="lazy" decoding="async">
+      <img src="assets/gal-4.jpg" alt="Especias de mercado: canela, comino y guindilla" width="900" height="600" loading="lazy" decoding="async">
+      <img src="assets/gal-5.jpg" alt="Comedor con mesas y ambiente cálido" width="900" height="600" loading="lazy" decoding="async">
+      <img src="assets/gal-6.jpg" alt="Pasta con burrata y jamón compartida en la mesa" width="900" height="1339" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section class="contact" id="contacto">
+  <div class="wrap contact__grid">
+    <div class="contact__info">
+      <span class="eyebrow">Dónde estamos</span>
+      <h2>C. Vaguada del Arcipreste, 2<br>Majadahonda</h2>
+
+      <ul class="contact__list">
+        <li>
+          <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div>
+            <strong>Dirección</strong>
+            <a href="https://www.google.com/maps/search/?api=1&query=Ciudadano+del+Mundo+C.+Vaguada+del+Arcipreste+2+Majadahonda" target="_blank" rel="noopener">C. Vaguada del Arcipreste, 2 · 28220 Majadahonda, Madrid</a>
+          </div>
+        </li>
+        <li>
+          <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span>
+          <div><strong>Teléfono</strong><a href="tel:+34910939786">910 93 97 86</a></div>
+        </li>
+      </ul>
+
+      <div class="hours">
+        <strong>Horario</strong>
+        <ul class="hours__list">
+          <li><span>Lunes</span><span>08:30 – 12:00</span></li>
+          <li><span>Martes</span><span>08:30 – 00:00</span></li>
+          <li><span>Miércoles</span><span>08:30 – 00:00</span></li>
+          <li><span>Jueves</span><span>08:30 – 00:00</span></li>
+          <li><span>Viernes</span><span>08:30 – 00:00</span></li>
+          <li><span>Sábado</span><span>08:30 – 01:00</span></li>
+          <li><span>Domingo</span><span>08:30 – 01:00</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="contact__map">
+      <iframe
+        title="Ubicación de Ciudadano del Mundo en Majadahonda"
+        src="https://www.google.com/maps?q=Ciudadano%20del%20Mundo%20C.%20Vaguada%20del%20Arcipreste%202%20Majadahonda&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#inicio" class="brand">
+          <span class="brand__mark">C</span>
+          <span class="brand__name">Ciudadano<span class="brand__sub">Del Mundo</span></span>
+        </a>
+        <p>Restaurante en Majadahonda.<br>Cocina de mercado española, italiana y magrebí.</p>
+      </div>
+      <nav class="footer__col">
+        <h4>La casa</h4>
+        <a href="#carta">Carta</a>
+        <a href="#destacados">Destacados</a>
+        <a href="#local">El local</a>
+      </nav>
+      <nav class="footer__col">
+        <h4>Reservas</h4>
+        <a href="tel:+34910939786">Llamar</a>
+      </nav>
+      <nav class="footer__col">
+        <h4>Contacto</h4>
+        <a href="tel:+34910939786">910 93 97 86</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Ciudadano+del+Mundo+C.+Vaguada+del+Arcipreste+2+Majadahonda" target="_blank" rel="noopener">C. Vaguada del Arcipreste, 2 · Majadahonda</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Ciudadano del Mundo</span>
+      <span>C. Vaguada del Arcipreste, 2 · 28220 Majadahonda, Madrid</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Flotantes: llamar + subir arriba (sin WhatsApp confirmado) -->
+<div class="fab">
+  <a href="tel:+34910939786" class="fab__btn fab__btn--tel" aria-label="Llamar">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+  </a>
+  <button class="fab__btn fab__btn--top" id="toTop" aria-label="Subir arriba">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
